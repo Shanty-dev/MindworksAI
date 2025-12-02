@@ -1,0 +1,160 @@
+.App {
+  min-height: 100vh;
+  background: #030712;
+}
+
+/* Hero section styles */
+.hero-section {
+  position: relative;
+  overflow: hidden;
+}
+
+.hero-gradient {
+  position: absolute;
+  width: 500px;
+  height: 500px;
+  border-radius: 50%;
+  filter: blur(100px);
+  opacity: 0.3;
+  z-index: 0;
+}
+
+.hero-gradient-cyan {
+  background: radial-gradient(circle, #00F0FF 0%, transparent 70%);
+  top: -100px;
+  left: -100px;
+}
+
+.hero-gradient-violet {
+  background: radial-gradient(circle, #7000FF 0%, transparent 70%);
+  bottom: -100px;
+  right: -100px;
+}
+
+/* Button styles */
+.btn-primary {
+  background: #00F0FF;
+  color: #000;
+  font-weight: 700;
+  text-transform: uppercase;
+  letter-spacing: 0.05em;
+  transition: all 0.3s ease;
+  border: none;
+  cursor: pointer;
+}
+
+.btn-primary:hover {
+  box-shadow: 0 0 25px rgba(0, 240, 255, 0.6);
+  transform: translateY(-2px);
+}
+
+.btn-secondary {
+  background: transparent;
+  border: 1px solid rgba(255, 255, 255, 0.2);
+  color: #fff;
+  transition: all 0.3s ease;
+}
+
+.btn-secondary:hover {
+  border-color: rgba(255, 255, 255, 0.5);
+  background: rgba(255, 255, 255, 0.05);
+}
+
+/* Glass morphism card */
+.glass-card {
+  background: linear-gradient(180deg, rgba(11, 15, 25, 0.8) 0%, rgba(11, 15, 25, 0.4) 100%);
+  backdrop-filter: blur(20px);
+  border: 1px solid rgba(255, 255, 255, 0.1);
+  transition: all 0.3s ease;
+}
+
+.glass-card:hover {
+  border-color: rgba(0, 240, 255, 0.5);
+  box-shadow: 0 0 30px rgba(0, 240, 255, 0.2);
+}
+
+/* KPI Card styles */
+.kpi-card {
+  background: #0B0F19;
+  border: 1px solid rgba(255, 255, 255, 0.1);
+  border-radius: 8px;
+  padding: 1.5rem;
+  transition: all 0.3s ease;
+}
+
+.kpi-card:hover {
+  border-color: #00F0FF;
+  box-shadow: 0 0 20px rgba(0, 240, 255, 0.2);
+}
+
+/* Trade table styles */
+.trade-table {
+  background: #0B0F19;
+  border: 1px solid rgba(255, 255, 255, 0.1);
+  border-radius: 8px;
+  overflow: hidden;
+}
+
+.trade-table th {
+  background: rgba(0, 240, 255, 0.05);
+  padding: 1rem;
+  font-family: 'Unbounded', display;
+  text-transform: uppercase;
+  font-size: 0.75rem;
+  letter-spacing: 0.05em;
+}
+
+.trade-table td {
+  padding: 1rem;
+  border-top: 1px solid rgba(255, 255, 255, 0.05);
+}
+
+.trade-table tr:hover {
+  background: rgba(0, 240, 255, 0.02);
+}
+
+/* Sidebar styles */
+.sidebar {
+  background: linear-gradient(180deg, rgba(11, 15, 25, 0.9) 0%, rgba(11, 15, 25, 0.7) 100%);
+  backdrop-filter: blur(20px);
+  border-right: 1px solid rgba(255, 255, 255, 0.1);
+}
+
+.sidebar-link {
+  transition: all 0.2s ease;
+  border-left: 3px solid transparent;
+  padding-left: 1.5rem;
+}
+
+.sidebar-link:hover {
+  background: rgba(0, 240, 255, 0.05);
+  border-left-color: #00F0FF;
+}
+
+.sidebar-link.active {
+  background: rgba(0, 240, 255, 0.1);
+  border-left-color: #00F0FF;
+}
+
+/* Pulse animation for live data */
+@keyframes pulse {
+  0%, 100% {
+    opacity: 1;
+  }
+  50% {
+    opacity: 0.5;
+  }
+}
+
+.pulse {
+  animation: pulse 2s cubic-bezier(0.4, 0, 0.6, 1) infinite;
+}
+
+/* Number formatting */
+.number-up {
+  color: #00FF94;
+}
+
+.number-down {
+  color: #FF0055;
+}
